@@ -15,3 +15,8 @@ After committing the changes, deploy the new version by 'tagging' the release:
 
     svn cp trunk tags/1.2.0
     svn --username=loudlever ci -m "tagging version 1.2.0" tags/1.2.0
+
+
+Other Repos:
+
+    tar -zcvf smart-navbar-0.0.2.tar.gz --exclude-from=./smart-navbar/.tar_exclude smart-navbar 

@@ -9,7 +9,7 @@ Then unzip the tarball into the Wordpress SVN directory:
     gunzip < ../../../pif_wp/wordpress/wp-content/plugins/heypublisher-submission-manager-1.2.0.tar.gz | \
        tar --strip-components=1 -xvf -
 
-**DON'T FORGET TO CHANGE THE BASE URL DEFINE TO POINT TO PROD:**
+**DON'T FORGET TO CHANGE THE BASE URL DEFINE TO POINT TO PROD AND TURN OFF DEBUG:**
 
 After committing the changes, deploy the new version by 'tagging' the release:
 

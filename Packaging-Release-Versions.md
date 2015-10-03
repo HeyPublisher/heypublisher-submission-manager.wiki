@@ -20,10 +20,10 @@ svn status
 1. To tag the new release:
 ```bash
 svn cp trunk tags/<TAG_ID>
-# Remove files you don't intend to commit - like `error.log`
+# Remove files you don't intend to commit - like `error.log` - if you want
 svn --username=loudlever ci -m "tagging version <TAG_ID>" tags/<TAG_ID>
 ```
-1. Up the core to stable tag
+1. Up the core to stable tag once you've verified it's in WordPress
 ```bash
 svn --username=loudlever ci -m "upping stable version to <TAG_ID>" trunk
 ```

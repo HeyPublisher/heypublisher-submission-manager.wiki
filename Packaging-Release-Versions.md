@@ -20,6 +20,7 @@ svn status
 1. To tag the new release:
 ```bash
 svn cp trunk tags/<TAG_ID>
+# Remove files you don't intend to commit - like `error.log`
 svn --username=loudlever ci -m "tagging version <TAG_ID>" tags/<TAG_ID>
 ```
 1. Up the core to stable tag

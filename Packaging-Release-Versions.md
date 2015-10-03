@@ -13,8 +13,19 @@ Then unzip the tarball into the Wordpress SVN directory:
 
 After committing the changes, deploy the new version by 'tagging' the release:
 
-    svn cp trunk tags/1.2.0
-    svn --username=loudlever ci -m "tagging version 1.2.0" tags/1.2.0
+1. See the changes to be committed:
+```bash
+svn status
+```
+1. To tag the new release:
+```bash
+svn cp trunk tags/<TAG_ID>
+svn --username=loudlever ci -m "tagging version <TAG_ID>" tags/<TAG_ID>
+```
+1. Up the core to stable tag
+```bash
+svn --username=loudlever ci -m "upping stable version to <TAG_ID>" trunk
+```
 
 
 Other Repos:

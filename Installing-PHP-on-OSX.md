@@ -13,5 +13,10 @@ Based on several [pages](https://medium.com/zenchef-tech-and-product/how-to-upgr
   >      with Zend OPcache v7.2.2, Copyright (c) 1999-2018, by Zend Technologies \
   >      with Xdebug v2.6.0, Copyright (c) 2002-2018, by Derick Rethans
 
+* Manually assigning a PHP version:
 
+  The above script enables the different versions by changing the symlink `/usr/local/php5` like:
 
+   `php5 -> /usr/local/php5-7.2.2-20180201-132629`
+  
+  Simply change the symlink and restart apache (`sudo apachectl restart`) to change versions.

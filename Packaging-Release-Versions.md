@@ -2,7 +2,7 @@ After committing the changes into `git`, you need to check into `svn` so WordPre
 
 + See all of the changes to be committed:
 ```bash
-cd [PATH_TO]/trunk
+# cd to root path (the one above `trunk`)
 svn status
 ```
 + Push the new version first, by tagging it:

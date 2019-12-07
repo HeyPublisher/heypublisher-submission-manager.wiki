@@ -1,17 +1,18 @@
-After committing the changes, deploy the new version by 'tagging' the release:
+After committing the changes into `git`, you need to check into `svn` so WordPress knows about them.
 
-1. See the changes to be committed:
++ See all of the changes to be committed:
 ```bash
+cd [PATH_TO]/trunk
 svn status
 ```
-1. To tag the new release:
++ Push the new version first, by tagging it:
 ```bash
 TAG=2.1.0
 svn cp trunk tags/$TAG
 # Remove files you don't intend to commit - like `error.log` - if you want
 svn --username=loudlever ci -m "tagging version $TAG" tags/$TAG
 ```
-1. Up the core to stable tag once you've verified it's in WordPress
++ Then up `trunk` to the stable tag once you've verified it's in WordPress
 ```bash
 svn --username=loudlever ci -m "upping stable version to $TAG" trunk
 ```
